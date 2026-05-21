@@ -1,0 +1,20 @@
+{
+  "name": "nodejs-publishi-api-main",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/costacianchetta-glitch/nodejs-publish-API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/costacianchetta-glitch/nodejs-publish-API/issues"
+  },
+  "homepage": "https://github.com/costacianchetta-glitch/nodejs-publish-API#readme"
+}
