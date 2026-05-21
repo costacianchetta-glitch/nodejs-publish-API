@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>COnsumindo API</title>
+</head>
+<body>
+    <div class="container">
+        <h1> Sistema de Pedidos</h1>
+        <!-- area de cadastro-->
+         <h2> Novo Pedido</h2>
+         <input type="text" id="cliente"
+         placeholder="Nome do Cliente">
+         <input type="text" id="produto"
+         placeholder="Produto">
+         <button onclick=""> Cadrastar Pedido</button>
+
+         <!-- area atualização-->
+          <h2> Atualizar Status</h2>
+          <input type="number" id="idAtualizar"
+          placeholder="ID do Pedido">
+          <input type="text"
+          id="statusAtualizar" placeholder="Novo status">
+          <button onclick=""> Cadastrar o Pedido</button>
+
+          <!-- area excluir-->
+           <h2> Cancelar Pedidos</h2>
+          <input type="number" id="idRemover"
+          placeholder="ID do Pedido">
+          <button onclick=""> Cancelar </button>
+
+           <!-- area excluir-->
+            <h2>Lista de Pedido</h2>
+            <ul id="lista"> Carregando Pedidos...</ul>
+
+
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
